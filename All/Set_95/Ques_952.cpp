@@ -1,0 +1,20 @@
+// Find a Peak Element
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int n;
+    cin >> n;
+    vector<int> a(n);
+    for (int &x : a) cin >> x;
+
+    int l = 0, r = n - 1;
+    while (l < r) {
+        int mid = l + (r - l) / 2;
+        if (a[mid] < a[mid + 1]) l = mid + 1;
+        else r = mid;
+    }
+    cout << l << '\n';
+    return 0;
+}
