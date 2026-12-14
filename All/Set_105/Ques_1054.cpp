@@ -1,0 +1,11 @@
+// Sum of the First N Even Numbers
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    long long n;
+    cin >> n;
+    cout << n * (n + 1) << '\n';
+    return 0;
+}
